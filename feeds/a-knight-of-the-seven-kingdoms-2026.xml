@@ -5,8 +5,16 @@
     <description>New season notifications for A Knight of the Seven Kingdoms. Data from TVmaze (tvmaze.com) under CC BY-SA 4.0.</description>
     <link>https://joetul.github.io/SeasonFeed/feeds/a-knight-of-the-seven-kingdoms-2026.xml</link>
     <language>en</language>
-    <lastBuildDate>Sun, 18 Jan 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 21 Feb 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://joetul.github.io/SeasonFeed/feeds/a-knight-of-the-seven-kingdoms-2026.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>A Knight of the Seven Kingdoms — Season 2</title>
+      <description>Premiere: 21 February 2027
+Finale: 21 February 2027</description>
+      <link>https://joetul.github.io/SeasonFeed/updates/a-knight-of-the-seven-kingdoms-2026-s2.html</link>
+      <guid isPermaLink="true">https://joetul.github.io/SeasonFeed/updates/a-knight-of-the-seven-kingdoms-2026-s2.html</guid>
+      <pubDate>Sun, 21 Feb 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>A Knight of the Seven Kingdoms — Season 1</title>
       <description>Premiere: 18 January 2026
