@@ -369,7 +369,7 @@
     "tvmaze_url": "https://www.tvmaze.com/shows/68407/black-doves",
     "network": "Netflix",
     "status": "To Be Determined",
-    "latest_season": 3,
+    "latest_season": 2,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/642/1607270.jpg",
     "premiered": "2024-12-05"
   },
@@ -1996,7 +1996,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/percy-jackson-and-the-olympians-2023.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/48108/percy-jackson-and-the-olympians",
     "network": "Disney+",
-    "status": "Running",
+    "status": "To Be Determined",
     "latest_season": 3,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/651/1628736.jpg",
     "premiered": "2023-12-19"
@@ -3417,7 +3417,7 @@
     "network": "Netflix",
     "status": "Running",
     "latest_season": 3,
-    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/586/1466410.jpg",
+    "image": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1643958.jpg",
     "premiered": "2022-11-23"
   },
   {
