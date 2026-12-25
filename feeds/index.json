@@ -533,7 +533,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/citadel-2023.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/45834/citadel",
     "network": "Prime Video",
-    "status": "To Be Determined",
+    "status": "Ended",
     "latest_season": 2,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/624/1560435.jpg",
     "premiered": "2023-04-28"
@@ -665,7 +665,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/dark-matter-2024.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/61315/dark-matter",
     "network": "Apple TV",
-    "status": "To Be Determined",
+    "status": "Ended",
     "latest_season": 2,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/633/1584721.jpg",
     "premiered": "2024-05-08"
@@ -841,7 +841,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/emily-in-paris-2020.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/41632/emily-in-paris",
     "network": "Netflix",
-    "status": "Running",
+    "status": "Ended",
     "latest_season": 6,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/652/1630937.jpg",
     "premiered": "2020-10-02"
@@ -1270,7 +1270,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/invasion-2021.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/49964/invasion",
     "network": "Apple TV",
-    "status": "To Be Determined",
+    "status": "Ended",
     "latest_season": 3,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/589/1473271.jpg",
     "premiered": "2021-10-22"
@@ -1468,7 +1468,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/loot-2022.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/60527/loot",
     "network": "Apple TV",
-    "status": "To Be Determined",
+    "status": "Ended",
     "latest_season": 3,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/594/1485065.jpg",
     "premiered": "2022-06-24"
@@ -1919,7 +1919,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/pachinko-2022.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/41375/pachinko",
     "network": "Apple TV",
-    "status": "Running",
+    "status": "Ended",
     "latest_season": 2,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/532/1330795.jpg",
     "premiered": "2022-03-25"
@@ -2073,7 +2073,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/prime-target-2025.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/74666/prime-target",
     "network": "Apple TV",
-    "status": "To Be Determined",
+    "status": "Ended",
     "latest_season": 1,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/553/1382698.jpg",
     "premiered": "2025-01-22"
@@ -2502,7 +2502,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/sugar-2024.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/62463/sugar",
     "network": "Apple TV",
-    "status": "To Be Determined",
+    "status": "Ended",
     "latest_season": 2,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/629/1574176.jpg",
     "premiered": "2024-04-05"
@@ -3514,7 +3514,7 @@
     "feed_url": "https://joetul.github.io/SeasonFeed/feeds/xo-kitty-2023.xml",
     "tvmaze_url": "https://www.tvmaze.com/shows/60509/xo-kitty",
     "network": "Netflix",
-    "status": "Running",
+    "status": "Ended",
     "latest_season": 3,
     "image": "https://static.tvmaze.com/uploads/images/medium_portrait/620/1550651.jpg",
     "premiered": "2023-05-18"
