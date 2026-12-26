@@ -5,8 +5,16 @@
     <description>New season notifications for Bridgerton. Data from TVmaze (tvmaze.com) under CC BY-SA 4.0.</description>
     <link>https://joetul.github.io/SeasonFeed/feeds/bridgerton-2020.xml</link>
     <language>en</language>
-    <lastBuildDate>Thu, 29 Jan 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 13 May 2027 00:00:00 GMT</lastBuildDate>
     <atom:link href="https://joetul.github.io/SeasonFeed/feeds/bridgerton-2020.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Bridgerton — Season 5</title>
+      <description>Premiere: 13 May 2027
+Finale: 13 May 2027</description>
+      <link>https://joetul.github.io/SeasonFeed/updates/bridgerton-2020-s5.html</link>
+      <guid isPermaLink="true">https://joetul.github.io/SeasonFeed/updates/bridgerton-2020-s5.html</guid>
+      <pubDate>Thu, 13 May 2027 00:00:00 GMT</pubDate>
+    </item>
     <item>
       <title>Bridgerton — Season 4</title>
       <description>Premiere: 29 January 2026
